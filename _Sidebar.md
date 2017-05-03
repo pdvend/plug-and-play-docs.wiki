@@ -4,3 +4,5 @@
 - [Ordenação](https://github.com/pdvend/plug-and-play-docs/wiki/Mecanismos-da-API:-Ordena%C3%A7%C3%A3o)
 - [Filtragem](https://github.com/pdvend/plug-and-play-docs/wiki/Mecanismos-da-API:-Filtragem)
 - [Transformação](https://github.com/pdvend/plug-and-play-docs/wiki/Mecanismos-da-API:-Transforma%C3%A7%C3%A3o)
+##### [Casos de Uso](https://github.com/pdvend/plug-and-play-docs/wiki/Casos-de-Uso)
+- [Seleção de itens via Auto-Atendimento + Pagamento no PDV](https://github.com/pdvend/plug-and-play-docs/wiki/Sele%C3%A7%C3%A3o-de-itens-via-Auto-Atendimento---Pagamento-no-PDV)
