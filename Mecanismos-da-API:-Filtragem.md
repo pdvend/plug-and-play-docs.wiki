@@ -4,7 +4,7 @@ Para utilizá-lo, é necessário informar o parâmetro `filter`. O valor desse p
 
 Cada *statement* é composto por três ou quatro partes, separadas por dois pontos (`:`): 
 
-- **Operador de conjunção (Opcional):** Indica com o statement se relaciona com o anterior, se deve ser conjuntivo ou disjuntivo. Os valores possíveis são `AND` e `OR`. Caso não informado, infere-se o operador `AND`.
+- **Operador de conjunção (Opcional):** Indica como o statement se relaciona com o anterior, se deve ser conjuntivo ou disjuntivo. Os valores possíveis são `AND` e `OR`. Caso não informado, infere-se o operador `AND`.
 
 - **Atributo (Obrigatório):** Indica qual o atributo que será utilizado no *statement*. Os valores possíveis são os atributos da entidade que está sendo consultada.
 
