@@ -2,4 +2,4 @@
 
 # Bem vindo!
 
-Nesta wiki você tem acesso a informações importantes sobre o PDVend Plug and Play. Verifique Veja alguns links úteis na barra lateral.
+Nesta wiki você tem acesso a informações importantes sobre o PDVend Plug and Play. Veja alguns links úteis na barra lateral.
