@@ -2,7 +2,7 @@
 
 A transformação dos dados é feita utilizando o parâmetro `transform`. Quando especificado, os parâmetros `page`, `count` e `order` serão ignorados. No entanto, o parâmetro `filter` continuará sendo considerado.
 
-Para uma transformação, considera-se uma operação e um atributo da lista de entidades. Que devem estar no seguinte padrão: `operação:atributo`.
+Para uma transformação, considera-se uma operação e um atributo da lista de entidades, que devem estar no seguinte padrão: `operação:atributo`.
 
 Abaixo a lista de operações válidas e seus resultados:
 
