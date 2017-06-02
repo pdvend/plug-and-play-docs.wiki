@@ -1,0 +1,17 @@
+# Limite de requisições
+
+O Plug And Play possui um mecanismo de proteção para bloquear solicitações abusivas, como mecanismo de segurança para evitar possíveis ataques ou uso abusivo dos nossos recursos de API.
+
+## Rate Limit Exceeded (Too Many Requests)
+
+Quando a API retorna o erro com o `código 2001` e `HTTP-STATUS 429`, indica uso abusivo da API. Com isso, é necessário aguardar o tempo necessário para poder voltar a utilizar os recursos da API.
+
+Ao receber esse erro, é importante verificar os headers da resposta, são eles:
+
+```
+X-RateLimit-Limit: Indica o limite de requisições do recurso que foi bloqueado.
+X-RateLimit-Remaining: Indica a quantidade restante de requisições para o recurso desejado.
+X-RateLimit-Reset: O tempo em que o limite será restabelecido.
+```
+
+Essas informações são importantes para o bom comportamento dos clientes que consomem a API, adequando-se assim, aos padrões de consumo de API definidos pelo Plug And Play.
