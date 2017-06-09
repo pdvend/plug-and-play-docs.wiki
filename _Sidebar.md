@@ -7,3 +7,5 @@
 - [Limite de requisições](https://github.com/pdvend/plug-and-play-docs/wiki/Limite-de-requisi%C3%A7%C3%B5es)
 ##### [Casos de Uso](https://github.com/pdvend/plug-and-play-docs/wiki/Casos-de-Uso)
 - [Seleção de itens via Auto-Atendimento + Pagamento no PDV](https://github.com/pdvend/plug-and-play-docs/wiki/Sele%C3%A7%C3%A3o-de-itens-via-Auto-Atendimento---Pagamento-no-PDV)
+
+##### [Integrando](https://github.com/pdvend/plug-and-play-docs/wiki/Integra%C3%A7%C3%A3o-com-PDVend-Plug-and-Play)
