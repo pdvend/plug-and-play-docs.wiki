@@ -50,6 +50,8 @@ Em caso de erro, o endpoint deverá retornar o seguinte:
 { "error": "Mensagem arbitrária que indica o motivo da falha de autenticação. Esta mensagem será exibida para o usuário" }
 ``` 
 
+Ao final da implementação deste endpoint, entre em contato conosco para que possamos atualizar o seu cadastro com o endereço do endpoint.
+
 # 3) Implemente a sincronização de mudanças
 Para as entidades abaixo, é necessário que você notifique a API do **Plug and Play** que ocorreram mudanças:
 
