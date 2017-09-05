@@ -2,7 +2,7 @@
 
 A transformação dos dados é feita utilizando o parâmetro `transform`. Quando especificado, os parâmetros `page`, `count` e `order` serão ignorados. No entanto, o parâmetro `filter` continuará sendo considerado.
 
-Para uma transformação, considera-se uma operação e um atributo da lista de entidades, que devem estar no seguinte padrão: `operação:atributo`.
+Para uma transformação, considera-se uma operação e um atributo da lista de entidades, que devem estar no seguinte padrão: `operação:atributo` para as operações que necessitam de um atributo, como `sum` ou `operação` para operações que não precisam de um atributo específico, como a `count` que irá retornar a contagem dos registros.
 
 Abaixo a lista de operações válidas e seus resultados:
 
@@ -10,6 +10,7 @@ Abaixo a lista de operações válidas e seus resultados:
 - `max`: Retorna o valor máximo do atributo na lista de resultados
 - `min`: Retorna o valor mínimo do atributo na lista de resultados
 - `avg`: Calcula o valor médio do atributo na lista de resultados
+- `count`: Retorna a contagem dos registros encontrados na lista de resultados
 
 Os atributos possíveis variam de acordo com cada entidade. 
 
@@ -36,3 +37,7 @@ Acessando o valor médio dos produtos:
 Acessando o somatório do valor das vendas (faturamento):
 
 `/v1/sales.json?transform=sum:total_value`
+
+Acessando a contagem das vendas:
+
+`/v1/sales.json?transform=count`
