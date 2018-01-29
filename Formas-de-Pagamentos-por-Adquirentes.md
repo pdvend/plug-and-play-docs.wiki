@@ -1,5 +1,8 @@
+##### Quando uma bandeira é informada, precisamos informar um adquirente que aceite a mesma, e vice-versa
 
+###### Lista de adquirentes por bandeiras, devem ser enviados exatamente como estão escritas abaixo
 
+```
 visa: ['smart_rede', 'cielo', 'stone', :'moderninha_pro'],
 mastercard: ['smart_rede', 'cielo', 'stone', :'moderninha_pro'],
 american_express: ['smart_rede', 'cielo'],
@@ -30,4 +33,5 @@ aura: 'cielo'],
 goodcard: 'cielo'],
 policard: 'cielo'],
 rede_compras: 'cielo',
-maxx_van: 'cielo',]
+maxx_van: 'cielo']
+```
