@@ -39,3 +39,6 @@ Dessa forma, para verificar se a mensagem é de fato válida, você precisa:
 Além do header comentado acima, há também a presença do nome da ação `action` e do payload `data`. O formato do payload poderá variar conforme a ação, por isso não foi especificado no exemplo.
 
 Utilizando esses dados, você poderá processar os eventos que ocorrem no **Plug and Play**.
+
+# Leia mais sobre
+- O payload das webhooks será um `WebhookEvent` (Veja a [Documentação da API](http://docs.plug-and-play.pdvend.com.br/))
