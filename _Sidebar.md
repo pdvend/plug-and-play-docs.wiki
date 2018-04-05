@@ -11,5 +11,3 @@
 - [Integração de vendas em aberto & Notificação de Conclusão](https://github.com/pdvend/plug-and-play-docs/wiki/Integra%C3%A7%C3%A3o-de-vendas-em-aberto-&-Notifica%C3%A7%C3%A3o-de-Conclus%C3%A3o)
 
 ##### [Formas de Pagamentos por Adquirentes](https://github.com/pdvend/plug-and-play-docs/wiki/Formas-de-Pagamentos-por-Adquirentes)
-
-##### [Integrando](https://github.com/pdvend/plug-and-play-docs/wiki/Integra%C3%A7%C3%A3o-com-PDVend-Plug-and-Play)
