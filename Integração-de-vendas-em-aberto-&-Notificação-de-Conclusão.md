@@ -73,13 +73,4 @@ Quando isto ocorrer, o Backoffice será notificado através da URL cadastrada na
 
 ### Leia mais sobre
 - [Autenticando requisições via API]()
-- [Cadastrando e autenticando Webhooks]()
-
-
-O payload será um `WebhookEvent` (Checar a [Documentação da API](http://docs.plug-and-play.pdvend.com.br/)):
-
-```
-POST https://api.acme.co/plug-and-play-webhooks/
-
-
-```
+- [Cadastrando e autenticando Webhooks](https://github.com/pdvend/plug-and-play-docs/wiki/Cadastrando-e-autenticando-Webhooks)
