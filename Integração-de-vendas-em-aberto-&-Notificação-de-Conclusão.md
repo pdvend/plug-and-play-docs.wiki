@@ -72,5 +72,5 @@ Seguindo o fluxo do caso de uso, a venda será faturada/finalizada no PDV. Nesse
 Quando isto ocorrer, o Backoffice será notificado através da URL cadastrada na webhook anteriormente configurada. 
 
 ### Leia mais sobre
-- [Autenticando requisições via API]()
+- [Autenticando requisições via API](https://github.com/pdvend/plug-and-play-docs/wiki/Autenticando-requisi%C3%A7%C3%B5es-via-API)
 - [Cadastrando e autenticando Webhooks](https://github.com/pdvend/plug-and-play-docs/wiki/Cadastrando-e-autenticando-Webhooks)
