@@ -75,13 +75,13 @@ Quando isto ocorrer, o Backoffice será notificado através da URL cadastrada na
 {
   "action": "sale",
   "data": {
-    "uuid": "5150dffd-b81e-4412-b444-0c730a4f46ac",
+    "uuid": "c8768ae4-37c5-4429-b0cd-1c7ba25f6246",
     "company_uuid": "ae245bf1-3ce8-4d1a-8e16-5a0d311ef359",
     "pos_operator_uuid": "0645b090-89d5-4bc4-b6ce-3c7cd0bec5d1",
     "status": "active",
     "cpf": null,
-    "created_at": "2018-04-06T18:04:04.099Z",
-    "activated_at": "2018-04-06T18:17:45.076Z",
+    "created_at": "2018-04-06T18:17:58.074Z",
+    "activated_at": "2018-04-06T18:27:09.613Z",
     "customer": null,
     "cart_items": [
       {
@@ -95,8 +95,8 @@ Quando isto ocorrer, o Backoffice será notificado através da URL cadastrada na
           "sell_value": 5000,
           "is_snapshot": true,
           "updated_at": "2018-04-06T15:34:25.881Z",
-          "uuid": "5150dffd-b81e-4412-b444-0c730a4f46ac:5150dffd-b81e-4412-b444-0c730a4f46ac:e5a48338-2ecf-4502-8e55-0d893144efec",
-          "stock_count": "-11.0",
+          "uuid": "c8768ae4-37c5-4429-b0cd-1c7ba25f6246:c8768ae4-37c5-4429-b0cd-1c7ba25f6246:e5a48338-2ecf-4502-8e55-0d893144efec",
+          "stock_count": "-12.0",
           "unit_label": "UNID",
           "variations": [],
           "image_url": null,
@@ -110,7 +110,7 @@ Quando isto ocorrer, o Backoffice será notificado através da URL cadastrada na
           "origin": "retail",
           "featured_images": [],
           "metadata": {},
-          "stock_value": -55000,
+          "stock_value": -60000,
           "products_uuids": null
         },
         "returned_quantity": "0.0",
@@ -119,38 +119,105 @@ Quando isto ocorrer, o Backoffice será notificado através da URL cadastrada na
     ],
     "payments": [
       {
-        "amount": 5000,
+        "amount": 1000,
+        "company_uuid": "ae245bf1-3ce8-4d1a-8e16-5a0d311ef359",
+        "metadata": {
+          "terminal_identifier": null,
+          "acquirer_authorization_number": null,
+          "installments": "1",
+          "acquirer_name": "nenhum",
+          "request_id": null,
+          "card_number": null
+        },
+        "type": "debit_card",
+        "processed_at": "2018-04-06T18:27:10.874Z",
+        "status": "done",
+        "uuid": "46e16550-9ecf-4419-8c18-a41f5e010584",
+        "sale_uuid": "c8768ae4-37c5-4429-b0cd-1c7ba25f6246",
+        "account_uuid": "ad9e9e42-95a3-406f-866d-ad76ed6de5da",
+        "real_amount": 1000,
+        "sale": {
+          "type": "receipt",
+          "number": 27,
+          "status": "active"
+        }
+      },
+      {
+        "amount": 1000,
+        "company_uuid": "ae245bf1-3ce8-4d1a-8e16-5a0d311ef359",
+        "metadata": {
+          "terminal_identifier": null,
+          "acquirer_authorization_number": null,
+          "installments": "4",
+          "acquirer_name": "nenhum",
+          "request_id": null,
+          "card_number": null
+        },
+        "type": "credit_card",
+        "processed_at": "2018-04-06T18:27:17.082Z",
+        "status": "done",
+        "uuid": "0a64a823-a404-4bb0-9d01-7e5a56cbed5e",
+        "sale_uuid": "c8768ae4-37c5-4429-b0cd-1c7ba25f6246",
+        "account_uuid": "ad9e9e42-95a3-406f-866d-ad76ed6de5da",
+        "real_amount": 1000,
+        "sale": {
+          "type": "receipt",
+          "number": 27,
+          "status": "active"
+        }
+      },
+      {
+        "amount": 1000,
+        "company_uuid": "ae245bf1-3ce8-4d1a-8e16-5a0d311ef359",
+        "metadata": {
+          "installments": "1"
+        },
+        "type": "others",
+        "processed_at": "2018-04-06T18:27:22.164Z",
+        "status": "done",
+        "uuid": "ea627eb9-bec7-414f-9439-dd7bc33a1600",
+        "sale_uuid": "c8768ae4-37c5-4429-b0cd-1c7ba25f6246",
+        "account_uuid": "ad9e9e42-95a3-406f-866d-ad76ed6de5da",
+        "real_amount": 1000,
+        "sale": {
+          "type": "receipt",
+          "number": 27,
+          "status": "active"
+        }
+      },
+      {
+        "amount": 2000,
         "company_uuid": "ae245bf1-3ce8-4d1a-8e16-5a0d311ef359",
         "metadata": {
           "installments": "1",
           "cashback": 0
         },
         "type": "money",
-        "processed_at": "2018-04-06T18:17:57.794Z",
+        "processed_at": "2018-04-06T18:27:23.573Z",
         "status": "done",
-        "uuid": "7f38c9bb-b29d-49a1-a389-20edff4dc044",
-        "sale_uuid": "5150dffd-b81e-4412-b444-0c730a4f46ac",
+        "uuid": "b18d5465-4599-4f5e-bffa-595523ee4e5f",
+        "sale_uuid": "c8768ae4-37c5-4429-b0cd-1c7ba25f6246",
         "account_uuid": "ad9e9e42-95a3-406f-866d-ad76ed6de5da",
-        "real_amount": 5000,
+        "real_amount": 2000,
         "sale": {
           "type": "receipt",
-          "number": 26,
+          "number": 27,
           "status": "active"
         }
       }
     ],
-    "updated_at": "2018-04-06T18:17:45.050Z",
+    "updated_at": "2018-04-06T18:27:09.584Z",
     "salesman_uuid": "0645b090-89d5-4bc4-b6ce-3c7cd0bec5d1",
     "account_uuid": "ad9e9e42-95a3-406f-866d-ad76ed6de5da",
     "document": {
       "type": "receipt",
       "account_uuid": "ad9e9e42-95a3-406f-866d-ad76ed6de5da",
       "company_uuid": "ae245bf1-3ce8-4d1a-8e16-5a0d311ef359",
-      "number": 26,
+      "number": 27,
       "serie": 1,
       "status": "issued",
-      "uuid": "d6d23142-b1a3-461d-90e8-5c029f8961b9",
-      "sale_uuid": "5150dffd-b81e-4412-b444-0c730a4f46ac",
+      "uuid": "c8d5559c-2a3d-4bce-b75c-76250294ed73",
+      "sale_uuid": "c8768ae4-37c5-4429-b0cd-1c7ba25f6246",
       "is_contingency": false
     },
     "email": null,
