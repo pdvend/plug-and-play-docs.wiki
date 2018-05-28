@@ -14,8 +14,10 @@ Este caso mostra como realizar o cadastro de clientes e produtos para serem vend
 ### Passos p/ Integração
 
 ##### Cadastro de produtos
+TODO
 
 ##### Cadastro de clientes
+TODO
 
 ##### Pontos de atenção
 - O UUID dos clientes e dos produtos são gerado pelo ERP, preferencialmente no formato UUID v4 segundo a [RFC 4122](https://www.ietf.org/rfc/rfc4122.txt), no entanto, podendo ser um identificador único do produto em outro formato.
