@@ -22,7 +22,29 @@ A requisição deve ser similar a esta:
 PATCH /v1/sellables/{uuid}
 
 {
-  TODO
+  "type": "product",
+  "category_uuid": null,
+  "code": "TEST8096",
+  "name": "Teste Webhooks",
+  "sell_value": 5000,
+  "stock_count": "-12.0",
+  "unit_label": "UNID",
+  "custom_sell_value": false,
+  "deleted": false,
+  "restock_count": 0,
+  "taxes": {
+    "ncm": "00000000",
+    "cest": "0000000",
+    "cfop": "5102",
+    "csosn": "102",
+    "origin": "07",
+    "pis": "07",
+    "cofins": "07"
+  },
+  "cost_value": null,
+  "origin": "retail",
+  "image_url": null,
+  "featured_images": []
 }
 ```
 
