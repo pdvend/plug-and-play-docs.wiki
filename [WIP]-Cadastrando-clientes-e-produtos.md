@@ -35,7 +35,21 @@ A requisição deve ser similar a esta:
 PATCH /v1/customers/{uuid}
 
 {
-  TODO
+  "name": "João silva",
+  "identification": "99999999999",
+  "email": "joao@example.com",
+  "notes": "Esse cliente é vegano",
+  "phone": "61912341234",
+  "birth_date": "1987-05-11T00:00:00.000Z",
+  "address": {
+    "zipcode": "72000000",
+    "street": "Av. Pau Brasil",
+    "complement": "Sala 1909/1910",
+    "number": "6",
+    "city": "Brasília",
+    "state": "DF",
+    "neighborhood": "Águas Claras",
+  }
 }
 ```
 
