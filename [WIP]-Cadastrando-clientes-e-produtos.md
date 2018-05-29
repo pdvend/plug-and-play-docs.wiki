@@ -14,10 +14,30 @@ Este caso mostra como realizar o cadastro de clientes e produtos para serem vend
 ### Passos p/ Integração
 
 ##### Cadastro de produtos
-TODO
+Para realizar o cadastro de produtos em um cenário de integração, sugere-se utilizar o método PATCH, dado que ele criará ou atualizará o produto em questão, baseado no UUID.
+
+A requisição deve ser similar a esta:
+
+```
+PATCH /v1/sellables/{uuid}
+
+{
+  TODO
+}
+```
 
 ##### Cadastro de clientes
-TODO
+Para realizar o cadastro de clientes em um cenário de integração, sugere-se utilizar o método PATCH, dado que ele criará ou atualizará o cliente em questão, baseado no UUID.
+
+A requisição deve ser similar a esta:
+
+```
+PATCH /v1/customers/{uuid}
+
+{
+  TODO
+}
+```
 
 ##### Pontos de atenção
 - O UUID dos clientes e dos produtos são gerado pelo ERP, preferencialmente no formato UUID v4 segundo a [RFC 4122](https://www.ietf.org/rfc/rfc4122.txt), no entanto, podendo ser um identificador único do produto em outro formato.
