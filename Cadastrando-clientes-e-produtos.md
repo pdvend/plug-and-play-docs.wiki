@@ -48,6 +48,12 @@ PATCH /v1/sellables/{uuid}
 }
 ```
 
+Os campos obrigatórios para o cadastro de produtos são:
+- `type`
+- `name`
+- `code`
+- `sell_value`
+
 ##### Cadastro de clientes
 Para realizar o cadastro de clientes em um cenário de integração, sugere-se utilizar o método PATCH, dado que ele criará ou atualizará o cliente em questão, baseado no UUID.
 
@@ -74,6 +80,8 @@ PATCH /v1/customers/{uuid}
   }
 }
 ```
+
+Para criar um cliente, é obrigatório o preenchimento de um entre os seguintes campos: `name`, `email` e `identification`.
 
 ##### Pontos de atenção
 - O UUID dos clientes e dos produtos são gerado pelo ERP, preferencialmente no formato UUID v4 segundo a [RFC 4122](https://www.ietf.org/rfc/rfc4122.txt), no entanto, podendo ser um identificador único do produto em outro formato.
