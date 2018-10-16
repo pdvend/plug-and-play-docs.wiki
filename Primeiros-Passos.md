@@ -153,3 +153,82 @@ Basta um POST para https://pdvend-pnp-dev.herokuapp.com/v1/companies/a0c42107-35
 
 Por fim, agora vamos fazer uma venda, com um produto, para um cliente e escolhendo a forma de pagamento em dinheiro:
 
+Para fazer uma venda basta POST https://pdvend-pnp-dev.herokuapp.com/v1/companies/a0c42107-350b-4e85-949f-dcfe490bab7a/sales
+
+body:
+
+```
+{
+  "activated_at": "2018-10-16T20:54:15.358Z",
+  "cart_items": [
+    {
+      "quantity": "1",
+      "sellable": {
+        "category_uuid": "",
+        "code": "BRIG262",
+        "company_uuid": "a0c42107-350b-4e85-949f-dcfe490bab7a",
+        "cost_value": 1000,
+        "featured_images": [],
+        "stock_count": "20",
+        "metadata": {},
+        "name": "brigadeiro2",
+        "optional_groups_uuids": [],
+        "optional_groups": [],
+        "products_uuids": {},
+        "sell_value": 2000,
+        "is_snapshot": true,
+        "taxes": {},
+        "type": "product",
+        "unit_label": "UNID",
+        "updated_at": "2018-10-16T20:08:11.076Z",
+        "uuid": "f96b6305-2307-465d-a262-0d8f792aa3b1:c7f9d634-0fdf-4087-a58a-d3d5a083fc49",
+        "variations": []
+      }
+    }
+  ],
+  "company_uuid": "a0c42107-350b-4e85-949f-dcfe490bab7a",
+  "created_at": "2018-10-16T20:54:03.104Z",
+  "device_uuid": "a46d40378ef6f2e0",
+  "document": {
+    "satXML": null,
+    "access_key": null,
+    "account_uuid": null,
+    "cfe_number": null,
+    "company_uuid": null,
+    "is_contingency": false,
+    "receival_timestamp": null,
+    "digest_value": null,
+    "legal_observations": null,
+    "number": 1,
+    "authorization_protocol": null,
+    "qrcode_url": null,
+    "qr_code_signature": null,
+    "sat_number": 0,
+    "sefaz_url": null,
+    "serie": 1,
+    "status": "issued",
+    "environment_type": null,
+    "type": "receipt",
+    "uuid": "de35f48e-bff8-4ba9-af4a-40cc2b95cf38",
+    "xml": null
+  },
+  "payments": [
+    {
+      "amount": 2000,
+      "company_uuid": "a0c42107-350b-4e85-949f-dcfe490bab7a",
+      "metadata": {
+        "installments": "1"
+      },
+      "type": "money",
+      "processed_at": "2018-10-16T20:54:15.282Z",
+      "status": "done",
+      "uuid": "38083400-4a97-457f-921c-0c40438ec059"
+    }
+  ],
+  "pos_operator_uuid": "f16f1e96-732e-488c-86ef-d51f2cc17bb9",
+  "salesman_uuid": "f16f1e96-732e-488c-86ef-d51f2cc17bb9",
+  "status": "active",
+  "updated_at": "2018-10-16T20:54:15.356Z",
+  "uuid": "f96b6305-2307-465d-a262-0d8f792aa3b1"
+}
+```
