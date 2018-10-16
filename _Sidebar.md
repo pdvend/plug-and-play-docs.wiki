@@ -1,5 +1,6 @@
 ##### [Página Inicial](https://github.com/pdvend/plug-and-play-docs/wiki)
 ##### [Autenticação da API](https://github.com/pdvend/plug-and-play-docs/wiki/Autenticando-requisi%C3%A7%C3%B5es-via-API)
+##### [Primeiros Passos](https://github.com/pdvend/plug-and-play-docs/wiki/Primeiros-Passos)
 ##### [Mecanismos da API](https://github.com/pdvend/plug-and-play-docs/wiki/Mecanismos-da-API)
 - [Paginação](https://github.com/pdvend/plug-and-play-docs/wiki/Mecanismos-da-API:-Pagina%C3%A7%C3%A3o)
 - [Ordenação](https://github.com/pdvend/plug-and-play-docs/wiki/Mecanismos-da-API:-Ordena%C3%A7%C3%A3o)
