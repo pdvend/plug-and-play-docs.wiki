@@ -18,6 +18,43 @@ Nesses exemplos foi utilizado o ambiente de homologação:
 
 ### 1. Criar uma conta
 
+Para criar uma conta (Account) deve-se realizar uma requisição POST para o seguinte:
+
+https://pdvend-pnp-dev.herokuapp.com/v1/accounts
+
+Com o seguinte body de exemplo:
+
+```
+{
+  "user": {
+    "name": "Nome",
+    "username": "paso1teste@example.com",
+    "password": "12345678",
+    "locale": "pt_BR"
+  },
+  "company": {
+    "name": "Empresa Teste",
+    "slug": "Empresa Teste",
+    "phone": "11111111111",
+    "email": "teste@example.com",
+    "segment": "",
+    "fiscal_informations": {},
+    "default_tip": {
+      "code": "GORJ",
+      "name": "Gorjeta",
+      "amount": 0
+    }
+  },
+  "locale": "pt_BR",
+  "origin": "pdvend"
+}
+```
+
+Com isso, será criada a empresa (Company) e um usuário (User), para testar basta ir na retarguarda e fazer login:
+
+http://app.dev.plug-and-play.pdvend.com.br/
+
+
 ### 2. Gerar um Token para acesso a API
 
 ### 3. Criar uma categoria
