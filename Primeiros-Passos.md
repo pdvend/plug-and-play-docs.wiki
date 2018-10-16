@@ -49,6 +49,9 @@ Com o seguinte body de exemplo:
   "origin": "pdvend"
 }
 ```
+Na resposta, guarde o company_uuid, ele é o identificador da sua empresa e será importante para as requests na API.
+
+Neste caso o company_uuid é a0c42107-350b-4e85-949f-dcfe490bab7a
 
 Com isso, será criada a empresa (Company) e um usuário (User), para testar basta ir na retarguarda e fazer login:
 
@@ -65,7 +68,32 @@ Com o token adquirido, agora basta adicionar no header `Authorization: Token tok
 
 ### 3. Criar uma categoria
 
+Para categorias (Category) basta enviar o nome da categoria caso queira adicionar uma categoria pai a categoria criada basta adicionar o category_uuid,
 
+POST para https://pdvend-pnp-dev.herokuapp.com/v1/companies/a0c42107-350b-4e85-949f-dcfe490bab7a/categories, com body:
+
+```
+{"name":"doces"}
+```
+
+Resposta:
+
+```
+{
+    "uuid": "ab1e2b03-c99a-4928-800c-c67ea59b7d94",
+    "category_uuid": null,
+    "name": "doces",
+    "updated_at": "2018-10-16T17:05:42.790Z",
+    "company_uuid": "a0c42107-350b-4e85-949f-dcfe490bab7a",
+    "deleted": false
+}
+```
+
+Caso queira criar uma categoria filha de doces basta pegar o category_uuid dela, por exemplo: quero criar uma categoria filha de doces chamada balas, o body fica:
+
+```
+{"name":"doces", category_uuid: 'ab1e2b03-c99a-4928-800c-c67ea59b7d94'}
+```
 
 ### 4. Criar um Produto
 
