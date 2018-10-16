@@ -59,9 +59,9 @@ http://app.dev.plug-and-play.pdvend.com.br/
 
 É possível gerar um token para acesso a API através da retaguarda: https://github.com/pdvend/plug-and-play-docs/wiki/Autenticando-requisi%C3%A7%C3%B5es-via-API
 
-Com o token adquirido, agora basta adicionar no header `Authorization: token=seutoken`, nesse caso, seutoken = 2cf123e9116d5325d4ea645b53036fc5
+Com o token adquirido, agora basta adicionar no header `Authorization: token=seutoken`, neste exemplo:
 
-Ficando então `Authorization: token=2cf123e9116d5325d4ea645b53036fc5`
+`Authorization: token=2cf123e9116d5325d4ea645b53036fc5`
 
 ### 3. Criar uma categoria
 
