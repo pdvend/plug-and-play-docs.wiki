@@ -9,5 +9,5 @@
 ##### [Casos de Uso](https://github.com/pdvend/plug-and-play-docs/wiki/Casos-de-Uso)
 - [Integração de vendas em aberto & Notificação de Conclusão](https://github.com/pdvend/plug-and-play-docs/wiki/Integra%C3%A7%C3%A3o-de-vendas-em-aberto-&-Notifica%C3%A7%C3%A3o-de-Conclus%C3%A3o)
 - [Cadastrando Produtos e Clientes](https://github.com/pdvend/plug-and-play-docs/wiki/Cadastrando-clientes-e-produtos)
-
+- [Cadastrando Webhooks](https://github.com/pdvend/plug-and-play-docs/wiki/Cadastrando-e-autenticando-Webhooks)
 ##### [Formas de Pagamentos por Adquirentes](https://github.com/pdvend/plug-and-play-docs/wiki/Formas-de-Pagamentos-por-Adquirentes)
