@@ -9,7 +9,7 @@ Para começar a integração com a API da PDVend, listaremos alguns pequenos pas
 5. Criar um Cliente
 6. Fazer uma venda
 
-Para facilitar, todos esses passos estão salvos no postman na seguinte collection: COLLECTIONAQUI.
+Para facilitar, todos esses passos estão salvos no postman na seguinte collection: https://www.getpostman.com/collections/90167a05ab8b926ec557
 
 Nesses exemplos foi utilizado o ambiente de homologação:
 
