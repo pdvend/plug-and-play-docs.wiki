@@ -97,6 +97,59 @@ Caso queira criar uma categoria filha de doces basta pegar o category_uuid dela,
 
 ### 4. Criar um Produto
 
+Para criar um produto é um POST para https://pdvend-pnp-dev.herokuapp.com/v1/companies/a0c42107-350b-4e85-949f-dcfe490bab7a/sellables com o seguinte body:
+
+```
+{
+  "category_uuid": null,
+  "code": "BRIG2691",
+  "cost_value": 1000,
+  "taxes": {
+    "use_default_configuration": true
+  },
+  "is_snapshot": false,
+  "name": "brigadeiro",
+  "optional_groups_uuids": [],
+  "products_uuids": {},
+  "stock_count": "20",
+  "restock_count": 0,
+  "sell_value": 2000,
+  "type": "product",
+  "unit_label": "UNID",
+  "uuid": "c7f9d634-0fdf-4087-a58a-d3d5a083fc48"
+}
+```
+
+Caso quisesse criar esse produto já com a categoria, bastaria adicionar o parâmetro category_uuid por exemplo.
+
 ### 5. Criar um Cliente
 
+Basta um POST para https://pdvend-pnp-dev.herokuapp.com/v1/companies/a0c42107-350b-4e85-949f-dcfe490bab7a/customers
+
+```
+{
+  "name": "thiago",
+  "identification": "94862731031",
+  "notes": "",
+  "address": {
+    "state": "",
+    "zipcode": "",
+    "city": "",
+    "neighborhood": "",
+    "street": "",
+    "number": "",
+    "complement": ""
+  },
+  "custom_fields": {},
+  "phone": null,
+  "email": "thiago@pdvend.com.br",
+  "birth_date": null,
+  "deleted": false,
+  "errors": []
+}
+```
+
 ### 6. Fazer uma venda
+
+Por fim, agora vamos fazer uma venda, com um produto, para um cliente e escolhendo a forma de pagamento em dinheiro:
+
