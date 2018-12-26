@@ -160,8 +160,9 @@ Estas combinações são descritas da seguinte forma:
 | Venda com recibo  | `{ "document": { "type": "receipt"}`  | `{ "status":  "active"}` | Venda sem emissão fiscal
 | Venda com emissão fiscal  | `{ "document": { "type": "nfce"}`  | `{ "status":  "active"}` | Venda com emissão fiscal (via aplicativo PDVend)
 | Venda com SAT  | `{ "document": { "type": "cfe"}`  | `{ "status":  "active"}` | Venda com emissão via SAT (via Aplicativo da PDVend)
-| Venda em aberto   | `{ "document": { "type": "order"}`  | `{ "status": "open"}` | Venda em aberto / orçamentos para clientes, essa venda deve ser finalizada, ou seja, alterada para algum outro tipo dos três anteriores e seu status alterados para active, para contar nos cálculos dos relatórios.
+| Venda em aberto   | `{ "document": { "type": "order"}`  | `{ "status": "open"}` | Venda em aberto / orçamentos para clientes.
 
+As vendas em aberto devem ser finalizadas posteriormente, ou seja, alterada para algum outro tipo dos três anteriores e seu status alterados para `active`, para contar nos cálculos dos relatórios.
 
 Com isso, agora vamos fazer uma venda com recibo, com um produto, para um cliente e escolhendo a forma de pagamento em dinheiro:
 
