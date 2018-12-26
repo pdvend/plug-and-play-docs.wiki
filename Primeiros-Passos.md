@@ -151,7 +151,19 @@ Basta um POST para https://pdvend-pnp-dev.herokuapp.com/v1/companies/a0c42107-35
 
 ### 6. Fazer uma venda
 
-Por fim, agora vamos fazer uma venda, com um produto, para um cliente e escolhendo a forma de pagamento em dinheiro:
+Existem 4 status de uma venda `[error, cancelled, active, open]`, além de 4 tipos de documento em uma venda `[cfe, nfce, order, receipt]`. Esses status e tipos de documento devem estar combinados para que seja possível realizar vendas em aberto, vendas normais e com emissão fiscal.
+
+Estas combinações são descritas da seguinte forma:
+
+| Tipo de venda | Campo Type no Objeto Document  | Status da Sale | Descrição 
+| ------------- | ------------- |------------- | ------------- |
+| Venda com recibo  | `{ "document": { "type": "receipt"}`  | `{ "status":  "active"}` | Venda sem emissão fiscal
+| Venda com emissão fiscal  | `{ "document": { "type": "nfce"}`  | `{ "status":  "active"}` | Venda com emissão fiscal (via aplicativo PDVend)
+| Venda com SAT  | `{ "document": { "type": "cfe"}`  | `{ "status":  "active"}` | Venda com emissão via SAT (via Aplicativo da PDVend)
+| Venda em aberto   | `{ "document": { "type": "order"}`  | `{ "status": "open"}` | Venda em aberto / orçamentos para clientes, essa venda deve ser finalizada, ou seja, alterada para algum outro tipo dos três anteriores e seu status alterados para active, para contar nos cálculos dos relatórios.
+
+
+Com isso, agora vamos fazer uma venda com recibo, com um produto, para um cliente e escolhendo a forma de pagamento em dinheiro:
 
 Para fazer uma venda basta POST https://pdvend-pnp-dev.herokuapp.com/v1/companies/a0c42107-350b-4e85-949f-dcfe490bab7a/sales
 
