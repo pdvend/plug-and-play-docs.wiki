@@ -13,14 +13,14 @@ Para facilitar, todos esses passos estão salvos no postman na seguinte collecti
 
 Nesses exemplos foi utilizado o ambiente de homologação:
 
-- url da API: https://pdvend-pnp-dev.herokuapp.com/v1/login
-- url da retaguarda web: http://app.dev.plug-and-play.pdvend.com.br/
+- url da API: [https://api.plug-and-play.pdvend.com.br](https://api.plug-and-play.pdvend.com.br)
+- url da retaguarda web: [http://app.plug-and-play.pdvend.com.br/](http://app.plug-and-play.pdvend.com.br/)
 
 ### 1. Criar uma conta
 
 Para criar uma conta (Account) deve-se realizar uma requisição POST para o seguinte:
 
-https://pdvend-pnp-dev.herokuapp.com/v1/accounts
+https://api.plug-and-play.pdvend.com.br/v1/accounts
 
 Com o seguinte body de exemplo:
 
@@ -70,7 +70,7 @@ Com o token adquirido, agora basta adicionar no header `Authorization: Token tok
 
 Para categorias (Category) basta enviar o nome da categoria caso queira adicionar uma categoria pai a categoria criada basta adicionar o category_uuid,
 
-POST para https://pdvend-pnp-dev.herokuapp.com/v1/companies/a0c42107-350b-4e85-949f-dcfe490bab7a/categories, com body:
+POST para https://api.plug-and-play.pdvend.com.br/v1/companies/a0c42107-350b-4e85-949f-dcfe490bab7a/categories, com body:
 
 ```
 {"name":"doces"}
@@ -97,7 +97,7 @@ Caso queira criar uma categoria filha de doces basta pegar o category_uuid dela,
 
 ### 4. Criar um Produto
 
-Para criar um produto é um POST para https://pdvend-pnp-dev.herokuapp.com/v1/companies/a0c42107-350b-4e85-949f-dcfe490bab7a/sellables com o seguinte body:
+Para criar um produto é um POST para https://api.plug-and-play.pdvend.com.br/v1/companies/a0c42107-350b-4e85-949f-dcfe490bab7a/sellables com o seguinte body:
 
 ```
 {
@@ -124,7 +124,7 @@ Caso quisesse criar esse produto já com a categoria, bastaria adicionar o parâ
 
 ### 5. Criar um Cliente
 
-Basta um POST para https://pdvend-pnp-dev.herokuapp.com/v1/companies/a0c42107-350b-4e85-949f-dcfe490bab7a/customers
+Basta um POST para https://api.plug-and-play.pdvend.com.br/v1/companies/a0c42107-350b-4e85-949f-dcfe490bab7a/customers
 
 ```
 {
@@ -166,7 +166,7 @@ As vendas em aberto devem ser finalizadas posteriormente, ou seja, alterada para
 
 Com isso, agora vamos fazer uma venda com recibo, com um produto, para um cliente e escolhendo a forma de pagamento em dinheiro:
 
-Para fazer uma venda basta POST https://pdvend-pnp-dev.herokuapp.com/v1/companies/a0c42107-350b-4e85-949f-dcfe490bab7a/sales
+Para fazer uma venda basta POST https://api.plug-and-play.pdvend.com.br/v1/companies/a0c42107-350b-4e85-949f-dcfe490bab7a/sales
 
 body:
 
