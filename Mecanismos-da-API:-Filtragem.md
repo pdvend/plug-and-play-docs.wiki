@@ -23,6 +23,8 @@ Os operadores lógicos possíveis e seus significados estão descritos abaixo:
 - `gte`: Verifica se o atributo é maior ou igual ao valor de comparação.
 - `not`: Verifica se o atributo é diferente do valor de comparação.
 - `like`: Verifica se o atributo está no formato do valor de comparação. O caractere `%` funciona como wildcard, no entanto, deve ser escapado segundo [percent encoding](https://en.wikipedia.org/wiki/Percent-encoding).
+- `in`: Busca os itens que contém o atributo a partir de uma lista passada por parâmetro 
+- `nin`: Busca os itens que contém não contém o atributo a partir de uma lista passada por parâmetro
 
 ##### Exemplos
 
@@ -45,3 +47,7 @@ Produtos que contenham `est` no início da descrição:
 Empresas com a inscrição estadual diferente de 903587989922:
 
 `/v1/companies.json?filter=state_registration:not:903587989922`
+
+Produtos que tenham o nome maça e laranja utilizando operador in, a lista deve ser passada na seguinte forma: `in:campo1|campo2|campo3|...|campoN`:
+
+`/v1/sellables.json?filter=name:in:leite|manteiga|pao`
