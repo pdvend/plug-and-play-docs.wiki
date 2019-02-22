@@ -25,6 +25,7 @@ Os operadores lógicos possíveis e seus significados estão descritos abaixo:
 - `like`: Verifica se o atributo está no formato do valor de comparação. O caractere `%` funciona como wildcard, no entanto, deve ser escapado segundo [percent encoding](https://en.wikipedia.org/wiki/Percent-encoding).
 - `in`: Busca os itens que contém o atributo a partir de uma lista passada por parâmetro 
 - `nin`: Busca os itens que não contém o atributo a partir de uma lista passada por parâmetro
+- `arr_eq`: Faz a mesma coisa que o `eq`, só que nesse caso, é possível passar um array.
 
 ##### Exemplos
 
